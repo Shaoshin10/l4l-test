@@ -1,0 +1,18 @@
+{
+  "title": "Beispiel-Wochenplan",
+  "week": "2026-12-14 bis 2026-12-18",
+  "updated": "2026-12-11T09:00:00+01:00",
+  "notice": "Nur ein erfundener Testplan, keine tatsächlichen Projekttermine.",
+  "days": {
+    "Montag": [
+      {"start":"08:30","end":"09:00","title":"Ankommen","status":"normal"},
+      {"start":"09:00","end":"10:30","title":"Lernzeit","status":"normal"},
+      {"start":"10:45","end":"12:30","title":"Kreativangebot","status":"changed","note":"Sportangebot entfällt (Beispiel)."},
+      {"start":"12:30","end":"13:00","title":"Tagesreflexion","status":"normal"}
+    ],
+    "Dienstag": [{"start":"08:30","end":"09:00","title":"Ankommen","status":"normal"},{"start":"09:00","end":"13:00","title":"Lernzeit und Praxis","status":"normal"}],
+    "Mittwoch": [{"start":"08:30","end":"09:00","title":"Ankommen","status":"normal"},{"start":"09:00","end":"13:00","title":"Projektarbeit","status":"normal"}],
+    "Donnerstag": [{"start":"08:30","end":"09:00","title":"Ankommen","status":"normal"},{"start":"09:00","end":"13:00","title":"Gemeinsames Kochen","status":"normal"}],
+    "Freitag": [{"start":"08:30","end":"09:00","title":"Ankommen","status":"normal"},{"start":"09:00","end":"13:00","title":"Wochenabschluss","status":"normal"}]
+  }
+}
